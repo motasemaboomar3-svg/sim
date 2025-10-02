@@ -1,0 +1,10 @@
+@page
+@model SimpleMessagesApp.Pages.IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+<h2>أرسل رسالة</h2>
+<form method="post">
+    <input type="text" asp-for="Text" placeholder="اكتب شيئاً..." />
+    <button type="submit">إرسال</button>
+</form>
